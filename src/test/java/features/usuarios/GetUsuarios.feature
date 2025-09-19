@@ -1,3 +1,5 @@
+# Podemos ter tags na Feature (testa todos os Scenarios) ou nos Scenarios (testa apenas aquele Scenario).
+#@smoke
 Feature: Método Get para listar usuarios cadastrados
 
   Background:
